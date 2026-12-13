@@ -4,7 +4,7 @@ Browser experiment that measures pointing speed and accuracy on mouse, touchpad,
 
 | Consent | Game (desktop) | Game (phone) |
 |---|---|---|
-| ![](docs/screenshots/consent.png) | ![](docs/screenshots/game-desktop.png) | ![](docs/screenshots/game-phone.png) |
+| ![](assets/Consent.jpeg) | ![](assets/Game%20desktop.jpeg) | ![](assets/Game%20phone.jpeg) |
 
 ## Run
 1. Open `index.html`.
@@ -47,7 +47,7 @@ Small pilot; the same person can appear under more than one device. Aggregated n
 | touchscreen (finger-sized layout) | 2 | 94 | 112 | 0.82 | 7.12 +/- 0.77 | 6.4% |
 | other (exploratory) | 1 | 96 | 287 | 0.94 | 2.98 +/- 1.01 | 6.2% |
 
-<img src="docs/fitts_fit.jpg" alt="Movement time against index of difficulty with a fitted line per device" width="49%"> <img src="docs/throughput.jpg" alt="Throughput per device" width="40%">
+<img src="results/fitts_fit.png" alt="Movement time against index of difficulty with a fitted line per device" width="49%"> <img src="results/throughput.png" alt="Throughput per device" width="40%">
 
 Error bars: standard deviation across people and levels.
 
